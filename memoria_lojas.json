@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-09T22:32:38",
+ "atualizado": "2026-12-09T22:34:05",
  "lojas": {
   "lojadomecanico.com.br": {
    "acertos": 25,
@@ -352,9 +352,10 @@
    "busca": "/busca?q={q}"
   },
   "atacadosaopaulo.com.br": {
-   "acertos": 50,
-   "ultimo": "2026-11-09",
+   "acertos": 51,
+   "ultimo": "2026-12-09",
    "itens": [
+    "caneta piloto azul para quadro branco",
     "caneta esferográfica azul",
     "fita isolante",
     "calculadora de mesa 12 dígitos",
@@ -385,7 +386,7 @@
    ],
    "metodos": {
     "navegador": 7,
-    "texto": 41
+    "texto": 42
    },
    "paginas": {
     "caneta esferográfica azul": "https://www.atacadosaopaulo.com.br/ki-5-caixas-caneta-esferografica-1-0mm---3un-azul--1un-preto-e-1un-vermelho---caixa-fechada-50un/p?srsltid=AU7gw4Vyg5t9J9U2FbmQcIfvLVIMmm-1Qb4l5EoZNMZ7S025fHvaLGbp",
@@ -413,11 +414,12 @@
     "desinfetante pinho 2 litros": "https://www.atacadosaopaulo.com.br/desinfetante-2-litros-pinho-0014-barra---un/p",
     "sabonete líquido 5 litros": "https://www.atacadosaopaulo.com.br/sabonete-liquido-5l-erva-doce---un---premisse/p",
     "máscara descartável tripla c/ 50": "https://www.atacadosaopaulo.com.br/mascara-descartavel-tripla-tnt-rosa-2167-splenda---50un/p",
-    "calculadora de mesa 12 dígitos": "https://www.atacadosaopaulo.com.br/calculadora-mesa-12-digitos-al8835b---un---alfacell/p"
+    "calculadora de mesa 12 dígitos": "https://www.atacadosaopaulo.com.br/calculadora-mesa-12-digitos-al8835b---un---alfacell/p",
+    "caneta piloto azul para quadro branco": "https://www.atacadosaopaulo.com.br/escritorio/escrita-escritorio/pinceis-quadro-branco-e-refis"
    },
    "naturezas": {
     "tintas e pintura": 1,
-    "papelaria e escritório": 24,
+    "papelaria e escritório": 25,
     "limpeza e higiene": 13,
     "elétrico": 6,
     "ferramentas": 2,
@@ -1410,24 +1412,26 @@
    }
   },
   "gimba.com.br": {
-   "acertos": 7,
-   "ultimo": "2026-10-06",
+   "acertos": 8,
+   "ultimo": "2026-12-09",
    "itens": [
+    "caneta piloto azul para quadro branco",
     "fita dupla face 12mm x 30m",
     "caneta esferográfica azul",
     "caneta piloto azul"
    ],
    "metodos": {
     "navegador": 1,
-    "texto": 6
+    "texto": 7
    },
    "paginas": {
     "caneta esferográfica azul": "https://www.gimba.com.br/canetas-esferograficas/caneta-esferografica-bic-cristal-ponta-media-1mm-azul-cx-c50-un?PID=3219",
     "caneta piloto azul": "https://www.gimba.com.br/pincel-para-quadro-branco/pincel-marcador-pilot-quadro-branco-recarregavel-20mm-azul-1-un?PID=149",
-    "fita dupla face 12mm x 30m": "https://www.gimba.com.br/fita-adesiva-dupla-face/fita-adesiva-dupla-face-fit-pel-pp-12mmx30m-acrilico-1-un?PID=160721"
+    "fita dupla face 12mm x 30m": "https://www.gimba.com.br/fita-adesiva-dupla-face/fita-adesiva-dupla-face-fit-pel-pp-12mmx30m-acrilico-1-un?PID=160721",
+    "caneta piloto azul para quadro branco": "https://www.gimba.com.br/pincel-para-quadro-branco/pincel-marcador-pilot-quadro-branco-recarregavel-20mm-azul-1-un?PID=149"
    },
    "naturezas": {
-    "papelaria e escritório": 5
+    "papelaria e escritório": 6
    }
   },
   "galpaodotoner.com.br": {
@@ -3957,20 +3961,23 @@
    }
   },
   "spiral.com.br": {
-   "acertos": 1,
-   "ultimo": "2026-10-06",
+   "acertos": 2,
+   "ultimo": "2026-12-09",
    "itens": [
+    "caneta piloto azul para quadro branco",
     "calculadora de mesa 12 dígitos"
    ],
    "metodos": {
     "navegador": 0,
-    "texto": 1
+    "texto": 2
    },
    "naturezas": {
-    "construção": 1
+    "construção": 1,
+    "papelaria e escritório": 1
    },
    "paginas": {
-    "calculadora de mesa 12 dígitos": "https://www.spiral.com.br/prod/calculadora-de-mesa-bateria-energia-solar-12-digitos-preto-1238-spiral-digit-pt-1-un/159072"
+    "calculadora de mesa 12 dígitos": "https://www.spiral.com.br/prod/calculadora-de-mesa-bateria-energia-solar-12-digitos-preto-1238-spiral-digit-pt-1-un/159072",
+    "caneta piloto azul para quadro branco": "https://www.spiral.com.br/prod/pincel-marcador-para-quadro-branco-3-0mm-azul-oval-bt-1-un/623729"
    }
   },
   "tekdistribuidor.com.br": {
@@ -5733,6 +5740,23 @@
    "paginas": {
     "fita isolante elétrica 18mm x 10m": "https://www.santeconline.com.br/fita-veda-rosca-18mm-x-10m-54501854-tigre"
    }
+  },
+  "leonelfrancaonline.com.br": {
+   "acertos": 1,
+   "ultimo": "2026-12-09",
+   "itens": [
+    "caneta piloto azul para quadro branco"
+   ],
+   "metodos": {
+    "navegador": 0,
+    "texto": 1
+   },
+   "naturezas": {
+    "papelaria e escritório": 1
+   },
+   "paginas": {
+    "caneta piloto azul para quadro branco": "https://www.leonelfrancaonline.com.br/papelaria/marcador-quadro-branco.html"
+   }
   }
  },
  "falhas": {
@@ -6955,6 +6979,16 @@
    "navegador": 0,
    "texto": 1,
    "ultimo": "2026-11-13"
+  },
+  "qualifor.com.br": {
+   "navegador": 1,
+   "texto": 1,
+   "ultimo": "2026-12-09"
+  },
+  "reynalpapeis.com.br": {
+   "navegador": 0,
+   "texto": 1,
+   "ultimo": "2026-12-09"
   }
  },
  "frases": {
@@ -6984,9 +7018,9 @@
    "ultimo": "2026-11-13"
   },
   "{item} preço brasil": {
-   "usos": 13.5293,
-   "acertos": 4.1937,
-   "ultimo": "2026-11-12"
+   "usos": 13.8528,
+   "acertos": 6.984,
+   "ultimo": "2026-12-09"
   },
   "{item} comprar brasil": {
    "usos": 18.38,
@@ -6999,7 +7033,7 @@
    "ultimo": "2026-11-13"
   }
  },
- "buscas": 189,
+ "buscas": 190,
  "sem_busca": {
   "arxiv.org": "2026-10-05",
   "papers.ssrn.com": "2026-10-05",
@@ -7037,7 +7071,7 @@
   "atacadosaopaulo.com.br": "2026-12-09",
   "soaresatacado.com.br": "2026-10-05",
   "cbinsights.com": "2026-10-05",
-  "gimba.com.br": "2026-11-09",
+  "gimba.com.br": "2026-12-09",
   "m.casadopapel.com.br": "2026-10-05",
   "metdata.com.br": "2026-10-05",
   "pt.accio.com": "2026-10-05",
@@ -7056,7 +7090,7 @@
   "atacadodolojista.com.br": "2026-12-09",
   "multiloja.com.br": "2026-10-06",
   "midea.com.br": "2026-10-06",
-  "lojascacula.com.br": "2026-11-09",
+  "lojascacula.com.br": "2026-12-09",
   "jofepar.com.br": "2026-10-06",
   "fermaquinas.com.br": "2026-10-06",
   "barzel.com.br": "2026-10-06",
@@ -7091,7 +7125,7 @@
  },
  "tavily": {
   "mes": "2026-12",
-  "n": 3
+  "n": 5
  },
  "nomes": {
   "papel contact": {
@@ -9612,6 +9646,35 @@
       "segundos": 20.1
      }
     }
+   },
+   {
+    "data": "2026-12-09T22:34:05",
+    "item": "Caneta piloto azul para quadro branco",
+    "natureza": "papelaria e escritório",
+    "segundos": 56.8,
+    "precos": 3,
+    "certos": 2,
+    "completo": true,
+    "api": 2,
+    "navegador": 2,
+    "frase": "{item} preço brasil",
+    "origens": {
+     "parecida": {
+      "tentativas": 3,
+      "precos": 1,
+      "segundos": 16.3
+     },
+     "natureza": {
+      "tentativas": 3,
+      "precos": 0,
+      "segundos": 14.7
+     },
+     "busca": {
+      "tentativas": 8,
+      "precos": 3,
+      "segundos": 25.8
+     }
+    }
    }
   ],
   "naturezas": {
@@ -9678,26 +9741,26 @@
     }
    },
    "papelaria e escritório": {
-    "itens": 1.0,
-    "segundos": 46.786,
-    "precos": 3.0,
-    "certos": 3.0,
-    "completos": 1.0,
+    "itens": 1.95,
+    "segundos": 101.197,
+    "precos": 5.85,
+    "certos": 4.85,
+    "completos": 1.95,
     "origens": {
      "parecida": {
-      "tentativas": 3.0,
-      "precos": 1.0,
-      "segundos": 15.791
+      "tentativas": 5.85,
+      "precos": 1.95,
+      "segundos": 31.315
      },
      "natureza": {
-      "tentativas": 3.0,
+      "tentativas": 5.85,
       "precos": 0.0,
-      "segundos": 14.097
+      "segundos": 28.052
      },
      "busca": {
-      "tentativas": 4.0,
-      "precos": 4.0,
-      "segundos": 16.879
+      "tentativas": 11.8,
+      "precos": 6.8,
+      "segundos": 41.795
      }
     }
    },
