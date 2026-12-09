@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-09T22:34:05",
+ "atualizado": "2026-12-09T22:35:28",
  "lojas": {
   "lojadomecanico.com.br": {
    "acertos": 25,
@@ -352,9 +352,10 @@
    "busca": "/busca?q={q}"
   },
   "atacadosaopaulo.com.br": {
-   "acertos": 51,
+   "acertos": 52,
    "ultimo": "2026-12-09",
    "itens": [
+    "papel sulfite a4 75g resma 500 folhas",
     "caneta piloto azul para quadro branco",
     "caneta esferográfica azul",
     "fita isolante",
@@ -386,7 +387,7 @@
    ],
    "metodos": {
     "navegador": 7,
-    "texto": 42
+    "texto": 43
    },
    "paginas": {
     "caneta esferográfica azul": "https://www.atacadosaopaulo.com.br/ki-5-caixas-caneta-esferografica-1-0mm---3un-azul--1un-preto-e-1un-vermelho---caixa-fechada-50un/p?srsltid=AU7gw4Vyg5t9J9U2FbmQcIfvLVIMmm-1Qb4l5EoZNMZ7S025fHvaLGbp",
@@ -415,11 +416,12 @@
     "sabonete líquido 5 litros": "https://www.atacadosaopaulo.com.br/sabonete-liquido-5l-erva-doce---un---premisse/p",
     "máscara descartável tripla c/ 50": "https://www.atacadosaopaulo.com.br/mascara-descartavel-tripla-tnt-rosa-2167-splenda---50un/p",
     "calculadora de mesa 12 dígitos": "https://www.atacadosaopaulo.com.br/calculadora-mesa-12-digitos-al8835b---un---alfacell/p",
-    "caneta piloto azul para quadro branco": "https://www.atacadosaopaulo.com.br/escritorio/escrita-escritorio/pinceis-quadro-branco-e-refis"
+    "caneta piloto azul para quadro branco": "https://www.atacadosaopaulo.com.br/escritorio/escrita-escritorio/pinceis-quadro-branco-e-refis",
+    "papel sulfite a4 75g resma 500 folhas": "https://www.atacadosaopaulo.com.br/papeis---pastas/papeis/papel-sulfite"
    },
    "naturezas": {
     "tintas e pintura": 1,
-    "papelaria e escritório": 25,
+    "papelaria e escritório": 26,
     "limpeza e higiene": 13,
     "elétrico": 6,
     "ferramentas": 2,
@@ -1742,9 +1744,10 @@
    }
   },
   "oceanob2b.com": {
-   "acertos": 6,
-   "ultimo": "2026-11-09",
+   "acertos": 7,
+   "ultimo": "2026-12-09",
    "itens": [
+    "papel sulfite a4 75g resma 500 folhas",
     "caneta esferográfica azul",
     "pasta az lombo largo",
     "arquivo morto caixa de papelão",
@@ -1752,17 +1755,19 @@
    ],
    "metodos": {
     "navegador": 0,
-    "texto": 6
+    "texto": 7
    },
    "naturezas": {
-    "papelaria e escritório": 5
+    "papelaria e escritório": 6
    },
    "paginas": {
     "caneta esferográfica azul": "https://www.oceanob2b.com/caneta-esferografica-bic-cristal-unidade-azul-p999866",
     "fita dupla face 12mm x 30m": "https://www.oceanob2b.com/fita-adesiva-dupla-face-4873-12mm-x-30m-scotch-3m-p996948",
     "arquivo morto caixa de papelão": "https://www.oceanob2b.com/escritorio-e-papelaria/caixa-e-arquivos",
-    "pasta az lombo largo": "https://www.oceanob2b.com/pasta-az-oficio-staples-folhas-bem-organizadas-oceano-b2b-p994862"
-   }
+    "pasta az lombo largo": "https://www.oceanob2b.com/pasta-az-oficio-staples-folhas-bem-organizadas-oceano-b2b-p994862",
+    "papel sulfite a4 75g resma 500 folhas": "https://oceanob2b.com/?s=Papel+sulfite+A4+75g+resma+500+folhas&post_type=product"
+   },
+   "busca": "/?s={q}&post_type=product"
   },
   "supermuffato.com.br": {
    "acertos": 1,
@@ -5757,6 +5762,40 @@
    "paginas": {
     "caneta piloto azul para quadro branco": "https://www.leonelfrancaonline.com.br/papelaria/marcador-quadro-branco.html"
    }
+  },
+  "jgatacadistadf.com.br": {
+   "acertos": 1,
+   "ultimo": "2026-12-09",
+   "itens": [
+    "papel sulfite a4 75g resma 500 folhas"
+   ],
+   "metodos": {
+    "navegador": 0,
+    "texto": 1
+   },
+   "naturezas": {
+    "papelaria e escritório": 1
+   },
+   "paginas": {
+    "papel sulfite a4 75g resma 500 folhas": "https://jgatacadistadf.com.br/produto/papel-sulfite-a4-resma-com-500-folhas"
+   }
+  },
+  "maskatesrdospassos.com": {
+   "acertos": 1,
+   "ultimo": "2026-12-09",
+   "itens": [
+    "papel sulfite a4 75g resma 500 folhas"
+   ],
+   "metodos": {
+    "navegador": 0,
+    "texto": 1
+   },
+   "naturezas": {
+    "papelaria e escritório": 1
+   },
+   "paginas": {
+    "papel sulfite a4 75g resma 500 folhas": "https://www.maskatesrdospassos.com/produto/papel-ofic-chamex-a4-office"
+   }
   }
  },
  "falhas": {
@@ -6998,8 +7037,8 @@
    "ultimo": "2026-11-13"
   },
   "{item} preço": {
-   "usos": 19.9936,
-   "acertos": 22.0194,
+   "usos": 19.9939,
+   "acertos": 22.9184,
    "ultimo": "2026-12-09"
   },
   "venda de {item}": {
@@ -7033,7 +7072,7 @@
    "ultimo": "2026-11-13"
   }
  },
- "buscas": 190,
+ "buscas": 191,
  "sem_busca": {
   "arxiv.org": "2026-10-05",
   "papers.ssrn.com": "2026-10-05",
@@ -7125,7 +7164,7 @@
  },
  "tavily": {
   "mes": "2026-12",
-  "n": 5
+  "n": 7
  },
  "nomes": {
   "papel contact": {
@@ -9675,6 +9714,35 @@
       "segundos": 25.8
      }
     }
+   },
+   {
+    "data": "2026-12-09T22:35:28",
+    "item": "Papel sulfite A4 75g resma 500 folhas",
+    "natureza": "papelaria e escritório",
+    "segundos": 34.6,
+    "precos": 3,
+    "certos": 3,
+    "completo": true,
+    "api": 2,
+    "navegador": 0,
+    "frase": "{item} preço",
+    "origens": {
+     "parecida": {
+      "tentativas": 3,
+      "precos": 1,
+      "segundos": 14.0
+     },
+     "natureza": {
+      "tentativas": 3,
+      "precos": 1,
+      "segundos": 15.7
+     },
+     "busca": {
+      "tentativas": 2,
+      "precos": 2,
+      "segundos": 4.8
+     }
+    }
    }
   ],
   "naturezas": {
@@ -9741,26 +9809,26 @@
     }
    },
    "papelaria e escritório": {
-    "itens": 1.95,
-    "segundos": 101.197,
-    "precos": 5.85,
-    "certos": 4.85,
-    "completos": 1.95,
+    "itens": 2.853,
+    "segundos": 130.699,
+    "precos": 8.557,
+    "certos": 7.607,
+    "completos": 2.853,
     "origens": {
      "parecida": {
-      "tentativas": 5.85,
-      "precos": 1.95,
-      "segundos": 31.315
+      "tentativas": 8.557,
+      "precos": 2.853,
+      "segundos": 43.715
      },
      "natureza": {
-      "tentativas": 5.85,
-      "precos": 0.0,
-      "segundos": 28.052
+      "tentativas": 8.557,
+      "precos": 1.0,
+      "segundos": 42.399
      },
      "busca": {
-      "tentativas": 11.8,
-      "precos": 6.8,
-      "segundos": 41.795
+      "tentativas": 13.21,
+      "precos": 8.46,
+      "segundos": 44.535
      }
     }
    },
