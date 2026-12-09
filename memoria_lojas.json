@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-11-13T20:06:48",
+ "atualizado": "2026-12-09T22:32:38",
  "lojas": {
   "lojadomecanico.com.br": {
    "acertos": 25,
@@ -56,9 +56,10 @@
    "paginas": {}
   },
   "telhanorte.com.br": {
-   "acertos": 14,
-   "ultimo": "2026-10-06",
+   "acertos": 15,
+   "ultimo": "2026-12-09",
    "itens": [
+    "fita isolante elétrica 18mm x 10m",
     "tinta acrílica branca 18 litros",
     "disjuntor 20a monopolar",
     "lâmpada",
@@ -66,16 +67,17 @@
    ],
    "metodos": {
     "navegador": 4,
-    "texto": 6
+    "texto": 7
    },
    "paginas": {
     "fita isolante": "https://www.telhanorte.com.br/eletrica/acessorios/fitas-isolantes",
     "lâmpada": "https://www.telhanorte.com.br/iluminacao/lampadas",
     "disjuntor 20a monopolar": "https://www.telhanorte.com.br/disjuntor-monopolar-20a-curva-c-steck-1399381/p",
-    "tinta acrílica branca 18 litros": "https://www.telhanorte.com.br/tinta-acrilica"
+    "tinta acrílica branca 18 litros": "https://www.telhanorte.com.br/tinta-acrilica",
+    "fita isolante elétrica 18mm x 10m": "https://www.telhanorte.com.br/fita-isolante-18mmx10m-preta-3m-imperial-1291483/p"
    },
    "naturezas": {
-    "elétrico": 3,
+    "elétrico": 4,
     "tintas e pintura": 1
    }
   },
@@ -5680,6 +5682,57 @@
    "paginas": {
     "cart 18,6 mm pb g": "https://mazellaairsoft.com.br/produto/43"
    }
+  },
+  "metaeletrica.com.br": {
+   "acertos": 1,
+   "ultimo": "2026-12-09",
+   "itens": [
+    "fita isolante elétrica 18mm x 10m"
+   ],
+   "metodos": {
+    "navegador": 0,
+    "texto": 1
+   },
+   "naturezas": {
+    "elétrico": 1
+   },
+   "paginas": {
+    "fita isolante elétrica 18mm x 10m": "https://www.metaeletrica.com.br/fita-isolante-18mm-x-10m-amarela-3m-00041"
+   }
+  },
+  "lojamanplex.com.br": {
+   "acertos": 1,
+   "ultimo": "2026-12-09",
+   "itens": [
+    "fita isolante elétrica 18mm x 10m"
+   ],
+   "metodos": {
+    "navegador": 0,
+    "texto": 1
+   },
+   "naturezas": {
+    "elétrico": 1
+   },
+   "paginas": {
+    "fita isolante elétrica 18mm x 10m": "https://lojamanplex.com.br/produto/kit-10-fita-isolante-antichama-branca-18mm-x-10m"
+   }
+  },
+  "santeconline.com.br": {
+   "acertos": 1,
+   "ultimo": "2026-12-09",
+   "itens": [
+    "fita isolante elétrica 18mm x 10m"
+   ],
+   "metodos": {
+    "navegador": 0,
+    "texto": 1
+   },
+   "naturezas": {
+    "elétrico": 1
+   },
+   "paginas": {
+    "fita isolante elétrica 18mm x 10m": "https://www.santeconline.com.br/fita-veda-rosca-18mm-x-10m-54501854-tigre"
+   }
   }
  },
  "falhas": {
@@ -6911,9 +6964,9 @@
    "ultimo": "2026-11-13"
   },
   "{item} preço": {
-   "usos": 19.9933,
-   "acertos": 18.9678,
-   "ultimo": "2026-11-13"
+   "usos": 19.9936,
+   "acertos": 22.0194,
+   "ultimo": "2026-12-09"
   },
   "venda de {item}": {
    "usos": 18.2947,
@@ -6946,7 +6999,7 @@
    "ultimo": "2026-11-13"
   }
  },
- "buscas": 188,
+ "buscas": 189,
  "sem_busca": {
   "arxiv.org": "2026-10-05",
   "papers.ssrn.com": "2026-10-05",
@@ -6981,7 +7034,7 @@
   "melhoresdotech.com.br": "2026-10-05",
   "telerio.com.br": "2026-10-05",
   "martinsatacado.com.br": "2026-10-05",
-  "atacadosaopaulo.com.br": "2026-11-05",
+  "atacadosaopaulo.com.br": "2026-12-09",
   "soaresatacado.com.br": "2026-10-05",
   "cbinsights.com": "2026-10-05",
   "gimba.com.br": "2026-11-09",
@@ -7000,7 +7053,7 @@
   "atacadao.com.br": "2026-10-06",
   "rdkluvas.com.br": "2026-10-06",
   "lojafabercastell.com.br": "2026-10-06",
-  "atacadodolojista.com.br": "2026-11-05",
+  "atacadodolojista.com.br": "2026-12-09",
   "multiloja.com.br": "2026-10-06",
   "midea.com.br": "2026-10-06",
   "lojascacula.com.br": "2026-11-09",
@@ -7029,15 +7082,16 @@
   "regatta.com.br": "2026-11-10",
   "pescaeciaarmas.com.br": "2026-11-12",
   "sapesca.com.br": "2026-11-12",
-  "lojanativaarmas.com.br": "2026-11-13"
+  "lojanativaarmas.com.br": "2026-11-13",
+  "telhanorte.com.br": "2026-12-09"
  },
  "serper": {
   "mes": "2026-11",
   "n": 140
  },
  "tavily": {
-  "mes": "2026-11",
-  "n": 225
+  "mes": "2026-12",
+  "n": 3
  },
  "nomes": {
   "papel contact": {
@@ -9529,30 +9583,59 @@
       "segundos": 89.1
      }
     }
+   },
+   {
+    "data": "2026-12-09T22:32:38",
+    "item": "Fita isolante elétrica 18mm x 10m",
+    "natureza": "elétrico",
+    "segundos": 56.0,
+    "precos": 3,
+    "certos": 2,
+    "completo": true,
+    "api": 3,
+    "navegador": 0,
+    "frase": "{item} preço",
+    "origens": {
+     "parecida": {
+      "tentativas": 3,
+      "precos": 0,
+      "segundos": 17.4
+     },
+     "natureza": {
+      "tentativas": 3,
+      "precos": 0,
+      "segundos": 18.5
+     },
+     "busca": {
+      "tentativas": 5,
+      "precos": 4,
+      "segundos": 20.1
+     }
+    }
    }
   ],
   "naturezas": {
    "elétrico": {
-    "itens": 1.95,
-    "segundos": 188.786,
-    "precos": 4.85,
-    "certos": 4.85,
-    "completos": 0.95,
+    "itens": 2.853,
+    "segundos": 235.367,
+    "precos": 7.607,
+    "certos": 6.607,
+    "completos": 1.902,
     "origens": {
      "parecida": {
-      "tentativas": 5.85,
-      "precos": 1.95,
-      "segundos": 45.12
+      "tentativas": 8.557,
+      "precos": 1.852,
+      "segundos": 60.233
      },
      "natureza": {
-      "tentativas": 5.85,
+      "tentativas": 8.557,
       "precos": 0.0,
-      "segundos": 36.486
+      "segundos": 53.187
      },
      "busca": {
-      "tentativas": 13.7,
-      "precos": 5.85,
-      "segundos": 107.152
+      "tentativas": 18.015,
+      "precos": 9.557,
+      "segundos": 121.902
      }
     }
    },
